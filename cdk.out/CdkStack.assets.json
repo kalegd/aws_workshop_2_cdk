@@ -1,7 +1,7 @@
 {
   "version": "41.0.0",
   "files": {
-    "c4326f9442e4c5cd739ff343ce0a371b8d09f3b9170fe704709468cc3d94aa1d": {
+    "98450ffb7fe46a5da436fd5874495e33c0391b70a90a7e76835523d536752285": {
       "displayName": "CdkStack Template",
       "source": {
         "path": "CdkStack.template.json",
@@ -10,7 +10,7 @@
       "destinations": {
         "current_account-current_region": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "c4326f9442e4c5cd739ff343ce0a371b8d09f3b9170fe704709468cc3d94aa1d.json",
+          "objectKey": "98450ffb7fe46a5da436fd5874495e33c0391b70a90a7e76835523d536752285.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

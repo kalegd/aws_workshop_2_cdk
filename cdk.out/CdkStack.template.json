@@ -29,48 +29,6 @@
     "aws:cdk:path": "CdkStack/WebsiteBucket/Resource"
    }
   },
-  "WebsiteBucketPolicyE10E3262": {
-   "Type": "AWS::S3::BucketPolicy",
-   "Properties": {
-    "Bucket": {
-     "Ref": "WebsiteBucket75C24D94"
-    },
-    "PolicyDocument": {
-     "Statement": [
-      {
-       "Action": "s3:GetObject",
-       "Effect": "Allow",
-       "Principal": {
-        "CanonicalUser": {
-         "Fn::GetAtt": [
-          "WebsiteDistributionOrigin1S3Origin432B5882",
-          "S3CanonicalUserId"
-         ]
-        }
-       },
-       "Resource": {
-        "Fn::Join": [
-         "",
-         [
-          {
-           "Fn::GetAtt": [
-            "WebsiteBucket75C24D94",
-            "Arn"
-           ]
-          },
-          "/*"
-         ]
-        ]
-       }
-      }
-     ],
-     "Version": "2012-10-17"
-    }
-   },
-   "Metadata": {
-    "aws:cdk:path": "CdkStack/WebsiteBucket/Policy/Resource"
-   }
-  },
   "WebsiteCloudfrontFunctionAD4FED3A": {
    "Type": "AWS::CloudFront::Function",
    "Properties": {
@@ -104,17 +62,6 @@
    },
    "Metadata": {
     "aws:cdk:path": "CdkStack/WebsiteCloudfrontFunction/Resource"
-   }
-  },
-  "WebsiteDistributionOrigin1S3Origin432B5882": {
-   "Type": "AWS::CloudFront::CloudFrontOriginAccessIdentity",
-   "Properties": {
-    "CloudFrontOriginAccessIdentityConfig": {
-     "Comment": "Identity for CdkStackWebsiteDistributionOrigin14DB00D5D"
-    }
-   },
-   "Metadata": {
-    "aws:cdk:path": "CdkStack/WebsiteDistribution/Origin1/S3Origin/Resource"
    }
   },
   "WebsiteDistribution75DCDA0B": {
@@ -155,17 +102,7 @@
        },
        "Id": "CdkStackWebsiteDistributionOrigin14DB00D5D",
        "S3OriginConfig": {
-        "OriginAccessIdentity": {
-         "Fn::Join": [
-          "",
-          [
-           "origin-access-identity/cloudfront/",
-           {
-            "Ref": "WebsiteDistributionOrigin1S3Origin432B5882"
-           }
-          ]
-         ]
-        }
+        "OriginAccessIdentity": ""
        }
       }
      ]
@@ -178,7 +115,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/32STW/CMAyGfws9Tm02mCZt3IAJbZeBYDc0TSE1w1Bi5jhFqOK/L6UB9YB2yoef2K9fp6e6zy/qoaMPLjP5Nitwqaq5aLNNw9V3ZQry+YrJiqpm4PZkHbyBzoHdlAo0x0WV8K37D72DpJ/cJWliaLcDK/HkwHhGOUZ6CGtdInHSrwJoJYDzSDSJ/gmc81EJzJiHYsIeTqfTVzpa2Zta07G3RpBsLdpbwZbEvNk2ry9c+opOGJc+PsphpX0hMyKZLDdgLj3F+3YvxPiDNsZLhAPwlEnIUHGVz5AjhyyZULYW2buA3jQzpllFWQPnyKCuty7pB12XQOSgDGZ9Hvd1S03pjOHXg5PQX23Q5CxuYAw4954HOJi6qJreR/XEx/XEb1E10TbllLpHVQ292YIEIfoMj8JjpiJUnzKWWiDa2mBps1y/z/J8bLnfjod5pjYMR23cfdl7Uj3V7WwcYhbnp2bN+gcvhXtbyAIAAA=="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/31QwW7CMAz9FnKc2gzYZettME07bQh2Q2gKqRmGEjPbKUJV/31iDYgD2imO/fz83hvaweOT7ffcQXJfbvMKl7aZqfPbzB3kq/EVxXLFFNQ2U5A9BYE3cCWwTKhCf5w3hm/1390OTGHuTGY87XYQNP0EfGTUY0KPYO1qJDZFYzwFhaCzhOiI/hn88VENzFiCKZQjtG27yMarcFNr9hqDV6RwEh2D4pXEsiu77TMue0FRxmVMSyWsXKx0SqQfyw34s6fUv/ZCjN8Y0rxGOABPmJQ8VRf5DCUyeM2V8rXqXkx2O8xEs0qynkXIozuVYop5cxkkHNQQ9PO4P1nqTucMPxFETbtIAV07azN5sM0o+i3ovDHOexAZU1CmyhRmwlg7hZRNB2vbNgtUgt3IfT3s28HA9nsbQcxTsHbavb8QdEXtYQIAAA=="
    },
    "Metadata": {
     "aws:cdk:path": "CdkStack/CDKMetadata/Default"
