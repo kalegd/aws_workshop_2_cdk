@@ -18,7 +18,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c4326f9442e4c5cd739ff343ce0a371b8d09f3b9170fe704709468cc3d94aa1d.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/98450ffb7fe46a5da436fd5874495e33c0391b70a90a7e76835523d536752285.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -69,20 +69,6 @@
             "data": "WebsiteBucket75C24D94"
           }
         ],
-        "/CdkStack/WebsiteBucket/Policy": [
-          {
-            "type": "aws:cdk:analytics:construct",
-            "data": {
-              "bucket": "*"
-            }
-          }
-        ],
-        "/CdkStack/WebsiteBucket/Policy/Resource": [
-          {
-            "type": "aws:cdk:logicalId",
-            "data": "WebsiteBucketPolicyE10E3262"
-          }
-        ],
         "/CdkStack/WebsiteCloudfrontFunction": [
           {
             "type": "aws:cdk:analytics:construct",
@@ -115,18 +101,6 @@
                 ]
               }
             }
-          }
-        ],
-        "/CdkStack/WebsiteDistribution/Origin1/S3Origin": [
-          {
-            "type": "aws:cdk:analytics:construct",
-            "data": {}
-          }
-        ],
-        "/CdkStack/WebsiteDistribution/Origin1/S3Origin/Resource": [
-          {
-            "type": "aws:cdk:logicalId",
-            "data": "WebsiteDistributionOrigin1S3Origin432B5882"
           }
         ],
         "/CdkStack/WebsiteDistribution/Resource": [
